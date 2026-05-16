@@ -1,126 +1,52 @@
-# 📚 Student Management System
+# Student Management System
 
-A web-based **Student Management System** built using **PHP and MySQL** that manages students, teachers, classes, attendance, exams, and library transactions.
-This system is integrated with a **Library Management System via API**, allowing both systems to share student data and track issued books per student.
+## Project Description
+The Student Management System is a web-based application developed using PHP, Node.js, Express.js, and MySQL. The system is designed to manage student records efficiently through CRUD operations and API integration.
 
----
-
-## 🚀 Features
-
-- 🔐 User Authentication (Admin / Teacher / Student / Parent)
-- 👨‍🎓 Student Management (Add, Update, Delete)
-- 👩‍🏫 Teacher Management
-- 📅 Class Scheduling System
-- 📝 Exam and Results Management
-- 📊 Attendance Tracking System
-- 📢 Notice Board System
-- 📚 Library Book Issuing System (Integrated)
-- 🔄 API-based system integration
+This project demonstrates backend and frontend development concepts including database connectivity, REST API implementation, authentication, and server-side processing.
 
 ---
 
-## 🔗 System Integration (API)
-
-This system is integrated with the **Library Management System** using a custom-built API.
-
-### 📌 Purpose of Integration
-The API connects both systems and allows **students to be linked with issued books**, ensuring accurate tracking of borrowed books per student.
-
-### 📌 Key Features
-- 📚 Each issued book is linked to a specific student record  
-- 🔄 Real-time data exchange between Student and Library systems  
-- 🧾 Tracks borrowing history per student  
-- ⚙️ Reduces data duplication across systems  
-- 🧩 Enables modular and scalable architecture  
-
-
-## 🛠️ Tech Stack
-
-- PHP (Core)
-- MySQL Database
-- HTML, CSS, JavaScript
-- Bootstrap (UI styling)
+## Features
+- Student Record Management
+- Add Student Information
+- Update Student Details
+- Delete Student Records
+- View Student List
+- User Authentication
+- REST API Integration
+- MySQL Database Connectivity
+- Responsive User Interface
 
 ---
 
-## 📂 Project Structure
+## Technologies Used
+- PHP
+- Node.js
+- Express.js
+- MySQL
+- JavaScript
+- HTML
+- CSS
+- Bootstrap
 
-student-management-system/
+---
+
+## Project Structure
+
+```text
+Student-Management-System/
 │
-├── api/
-│ └── get-students.php
-│
+├── Database/
+├── Screenshots/
 ├── assets/
 ├── images/
-├── database/
-│ └── student-management-system.sql
-│
-├── includes/
-│ ├── header.php
-│ ├── footer.php
-│ ├── sidebar.php
-│ └── nav-menu.php
-│
-├── modules/
-│ ├── student.php
-│ ├── teacher.php
-│ ├── attendance.php
-│ ├── exam.php
-│ ├── schedule.php
-│ ├── notice.php
-│ └── class.php
-│
-├── auth/
-│ ├── login.php
-│ └── logout.php
-│
-├── index.php
-├── profile.php
-├── database.php
+├── api/
 ├── README.md
-└── LICENSE
-
-
-
-📡 API Endpoints Used
-
-👨‍🎓 Get Students GET http://localhost/Student-Management-System/api/get_students.php
-
-📌 Retrieves student records from the Student Management System for use in the Library System.
-
-
-
-👨‍💻 Author
-
-NAME: Albuen, Monaliza F.
-
-GitHub: 👉 https://github.com/MonalizaAlbuen/Student-Management-System
-
-
-## ⚙️ Installation
-
---bash--
-
-git clone https://github.com/YOUR_USERNAME/student-management-system.git
-
-Setup Steps:
-Import the database file (library_db.sql) into MySQL
-Move project folder to htdocs (XAMPP)
-Start Apache and MySQL
-Open in browser:
-
-http://localhost/student-management-system/
-
-
-
-Use the following credentials to access the system after installation:
-
-👤 Username: teacher@gmail.com
-
-🔒 Password: teacher123
-
-⚠️ These credentials are provided for demonstration purposes. It is recommended to change the password after installation.
-
-
-
-
+├── database.php
+├── index.php
+├── login.php
+├── logout.php
+├── header.php
+├── footer.php
+└── package.json
